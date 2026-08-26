@@ -40,6 +40,10 @@ Feature: Get Users
     And match each response[*].address.suite == '#notnull'
 
 
-
+  Scenario: Get - Users By Valid Email
+    #Given path 'users'
+    When method GET
+    And match response[0].email == 'Sincere@april.biz'
+    Then status 200
 
 
